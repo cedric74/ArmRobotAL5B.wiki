@@ -13,6 +13,8 @@ Forward Kinematic
 Denavit-Hartenberg (DH) convention
 
 DH Table:
+
+
 | i | theta_i    | d_i  | a_i   | alpha_i |
 |---|------------|------|-------|--------|
 | 1 | theta1     | 70mm | 00mm  | -90d   |
